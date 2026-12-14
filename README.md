@@ -52,13 +52,14 @@ Tokens: [`tokens/colors.css`](tokens/colors.css), shared by HEXGUARD and HWDOJO.
 
 | Name | Hex | Use |
 |---|---|---|
-| Ink | `#121212` | Text, dark backgrounds |
+| Void | `#000000` | Page background on screens: pitch black |
+| Ink | `#121212` | Text on light backgrounds; cards, panels and headers on Void |
 | Bone | `#EDE9E1` | Light backgrounds, text on Ink |
 | Signal | `#FF5A1F` | The mark and accents. Keep it to one or two touches per layout. |
 | Stone (dark) | `#4D4840` | Secondary text on Bone |
 | Stone (light) | `#A39C90` | Secondary text on Ink |
 
-Signal on Ink and Ink on Signal both have good contrast. Don't set small text in Signal on Bone.
+Use Void for the page and Ink for anything raised on it. Signal on Void, Signal on Ink and Ink on Signal all have good contrast. Don't set small text in Signal on Bone.
 
 ## Type
 

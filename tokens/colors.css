@@ -2,7 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root {
-  --hg-ink: #121212;
+  --hg-void: #000000;  /* page background: pitch black */
+  --hg-ink: #121212;   /* text on light, raised surfaces on Void */
   --hg-bone: #EDE9E1;
   --hg-paper: #F7F5F0;
   --hg-signal: #FF5A1F;
